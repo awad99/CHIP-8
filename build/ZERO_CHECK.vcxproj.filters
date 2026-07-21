@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\awad\Downloads\chip8-emulator\chip8-emulator\build\CMakeFiles\7a200c81c481577f3ecc360b11068264\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{026CCE85-5818-3D60-BF61-65505CAAAF77}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

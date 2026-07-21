@@ -1,0 +1,10 @@
+^C:\USERS\AWAD\DOWNLOADS\CHIP8-EMULATOR\CHIP8-EMULATOR\BUILD\CMAKEFILES\7A200C81C481577F3ECC360B11068264\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/awad/Downloads/chip8-emulator/chip8-emulator -BC:/Users/awad/Downloads/chip8-emulator/chip8-emulator/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/build/chip8_emulator.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

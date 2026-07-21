@@ -1,0 +1,4 @@
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/out/build/x64-Debug/CMakeFiles/chip8_core.dir
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/out/build/x64-Debug/CMakeFiles/chip8.dir
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

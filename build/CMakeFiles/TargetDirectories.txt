@@ -1,0 +1,4 @@
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/build/CMakeFiles/chip8_core.dir
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/build/CMakeFiles/chip8.dir
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/awad/Downloads/chip8-emulator/chip8-emulator/build/CMakeFiles/ZERO_CHECK.dir
